@@ -1,0 +1,9 @@
+name: eks-baseline
+runtime:
+  name: nodejs
+  options:
+    packagemanager: npm
+description: HIPAA-minded EKS baseline (VPC, encrypted EKS with control-plane logging, KMS) with a CrossGuard policy pack
+config:
+  aws:region:
+    value: us-east-1

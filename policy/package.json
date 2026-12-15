@@ -1,0 +1,13 @@
+{
+  "name": "phi-baseline-policy",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@pulumi/aws": "^7.0.0",
+    "@pulumi/policy": "^1.13.0",
+    "@pulumi/pulumi": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

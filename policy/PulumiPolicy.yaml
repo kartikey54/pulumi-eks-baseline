@@ -1,0 +1,2 @@
+runtime: nodejs
+description: Baseline guardrails for PHI-capable AWS and EKS stacks
